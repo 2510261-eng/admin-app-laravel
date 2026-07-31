@@ -1,0 +1,120 @@
+body{
+    background:#6B4423;
+}
+
+
+/* Tarjeta */
+
+.auth-card{
+
+    background:#3B2415;
+
+    border:1px solid #8B5A2B;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.5);
+
+}
+
+
+
+/* Títulos */
+
+.auth-title{
+
+    color:#7BC96F;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Texto */
+
+.auth-text{
+
+    color:#ddd;
+
+    text-align:center;
+
+}
+
+
+
+/* Labels */
+
+label{
+
+    color:#eee !important;
+
+}
+
+
+
+/* Inputs */
+
+input{
+
+    background:#24170f !important;
+
+    color:white !important;
+
+    border-color:#8B5A2B !important;
+
+}
+
+
+
+input:focus{
+
+    border-color:#7BC96F !important;
+
+}
+
+
+
+/* Botones */
+
+.auth-button{
+
+    background:#5FA052 !important;
+
+    border:none !important;
+
+    color:white !important;
+
+    border-radius:10px;
+
+    padding:12px 25px;
+
+}
+
+
+
+.auth-button:hover{
+
+    background:#7BC96F !important;
+
+    color:#3B2415 !important;
+
+}
+
+
+
+/* Links */
+
+a{
+
+    color:#7BC96F !important;
+
+}
